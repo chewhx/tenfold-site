@@ -16,30 +16,34 @@
   <main class="wrap">
     <section class="intro" aria-labelledby="intro-title">
       <h1 id="intro-title">Currency at a glance.</h1>
-      <p>Tenfold is a native iOS currency converter. See useful amounts in another currency without typing each one. Swipe to change the scale or tap a row to see the amounts in between. Tenfold Pro unlocks saved currency pairs.</p>
+      <p>Tenfold is a native iOS currency converter. See useful amounts in another currency without typing each one. Swipe to change the scale or tap a row to see the amounts in between. Saved currency pairs are planned for Tenfold Pro.</p>
     </section>
     <section id="privacy" aria-labelledby="privacy-title" tabindex="-1">
       <h2 id="privacy-title">Privacy Policy</h2>
-      <p class="draft"><strong>Draft.</strong> The app’s data practices and support email are pending confirmation.</p>
-
-      <h3>Website and release notes</h3>
-      <p>This page uses only HTML and CSS. It sets no cookies and includes no analytics, tracking scripts, or external fonts. The page does not fetch the release feed. The <a href="./release.json">release feed</a> is a public JSON file intended for Tenfold to display release notes in the app.</p>
-      <p>Tenfold’s feed request behavior, including its timing and any app-supplied information, is pending verification. For the planned GitHub Pages host, GitHub says it logs visitors’ IP addresses for security purposes. Confirm the host’s handling of requests to the feed before publishing.</p>
+      <p class="draft"><strong>Draft for review.</strong> Developer identity and privacy contact are pending confirmation. This draft describes the current iOS code and the planned GitHub Pages deployment.</p>
 
       <h3>Exchange rates</h3>
-      <p>Confirm the rate provider, where the app sends requests, what data it sends, and whether rates are cached.</p>
+      <p>Tenfold downloads a common USD-based exchange-rate dataset from jsDelivr and Cloudflare Pages. The requests carry no selected currencies, saved pairs, or conversion amounts. Tenfold calculates conversions on your device.</p>
+      <p>Tenfold checks rates when you open or return to the app, about every 15 minutes while active and online, and after connectivity returns. It also asks iOS to refresh rates in the background about once a day when permitted. You can turn off Background App Refresh in iOS Settings.</p>
+      <p>The rate hosts receive your IP address and standard request information. Their privacy policies explain how they handle this information.</p>
+      <p><a href="https://www.jsdelivr.com/terms/privacy-policy">jsDelivr Privacy Policy</a> · <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare Privacy Policy</a></p>
 
-      <h3>Saved currency pairs and iCloud</h3>
-      <p>Confirm where Tenfold Pro saves currency pairs and whether it uses iCloud to sync them or any other app data.</p>
+      <h3>Device storage</h3>
+      <p>Tenfold stores your selected currencies and denomination preferences on your device. It also keeps the latest valid rate snapshot so you can use it offline. The app has no iCloud sync. Your device or backup provider may include app data in backups according to your settings.</p>
+      <p>A valid newer download replaces the cached rates. To remove local app data, use Delete App in iOS. You can manage retained backups separately through your backup provider.</p>
 
       <h3>Purchases</h3>
-      <p>Confirm how Tenfold Pro purchases and restores are handled, including whether the app sends or stores transaction or entitlement data.</p>
+      <p>The current app has no payment or purchase restoration integration. Saved currency pairs are available in a development preview only. This policy will need updating when real purchases and saved pairs are available.</p>
 
-      <h3>Analytics and crash reporting</h3>
-      <p>Confirm whether the app uses analytics, crash reporting, or other diagnostics, and what information any such service receives.</p>
+      <h3>Analytics and diagnostics</h3>
+      <p>Tenfold does not require an account or include ads, analytics, tracking, or an app-integrated crash reporting service. It uses elapsed device time locally to distinguish gestures.</p>
+
+      <h3>Website and release notes</h3>
+      <p>This page uses no cookies, analytics, tracking scripts, or external fonts. It does not automatically request the <a href="./release.json">public release feed</a>. The current iOS app does not fetch that feed.</p>
+      <p>The planned host, GitHub Pages, logs visitors’ IP addresses for security. Requests for the release feed go to the same host. <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/about-github-pages">About GitHub Pages</a></p>
 
       <h3>Contact</h3>
-      <p>Support email pending confirmation.</p>
+      <p>Privacy contact pending confirmation.</p>
     </section>
   </main>
 </body>
