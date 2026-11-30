@@ -7,7 +7,7 @@
 }
 
 * { box-sizing: border-box; }
-body, figure { margin: 0; }
+body { margin: 0; }
 
 body {
   -webkit-user-select: none;
@@ -45,7 +45,16 @@ a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
   display: grid;
   justify-items: center;
   text-align: center;
-  padding-block: clamp(3rem, 9vw, 7rem) clamp(2rem, 5vw, 4rem);
+  padding-block: clamp(3rem, 8vw, 6rem) clamp(2.5rem, 6vw, 4.5rem);
+}
+
+.app-icon {
+  display: block;
+  width: clamp(4rem, 10vw, 6rem);
+  height: auto;
+  margin-bottom: clamp(1.5rem, 4vw, 2.25rem);
+  border-radius: 22%;
+  box-shadow: 0 0.5rem 1.5rem #173c2d26;
 }
 
 h1, h2, h3 {
@@ -55,56 +64,22 @@ h1, h2, h3 {
 }
 
 h1 {
-  font-size: clamp(2.75rem, 8vw, 7rem);
-  letter-spacing: -0.065em;
+  font-size: clamp(2.625rem, 7vw, 6rem);
+  letter-spacing: -0.06em;
+  text-wrap: balance;
 }
 
 p { margin-block: 0.6rem 0; }
-.lead { margin-top: 1.25rem; max-width: 42ch; font-size: 1.14rem; }
-.store { margin-top: 1.5rem; padding-block: 0.75rem; }
+.lead { margin-top: 1.25rem; max-width: 44ch; text-wrap: pretty; font-size: 1.14rem; }
+.store { margin-top: 1.75rem; }
 .store img { display: block; height: 44px; width: auto; }
-
-.demo {
-  display: grid;
-  justify-items: center;
-  gap: 1.5rem;
-  padding: clamp(1.5rem, 6vw, 4.5rem);
-  margin-bottom: clamp(2rem, 6vw, 4rem);
-  background: radial-gradient(ellipse at 50% 90%, #43755c 0%, #163a2c 75%);
-  border-radius: clamp(1rem, 4vw, 2.5rem);
-}
-
-.phone {
-  width: min(100%, 16.5rem);
-  padding: 0.4rem;
-  aspect-ratio: 9 / 17;
-  display: grid;
-  grid-template-rows: minmax(0, 1fr);
-  border-radius: 2rem;
-  background: #172a22;
-  box-shadow: 0 1.5rem 3rem #0a201c66, 0 0 0 1px #a9c9b180;
-}
-
-.mockup, .phone video {
-  width: 100%;
-  height: 100%;
-  border-radius: 1.6rem;
-  background: #fbfdfa;
-}
-
-.mockup { padding: 0.9rem clamp(0.65rem, 3vw, 1.2rem); }
-.phone video { display: block; object-fit: contain; background: #172a22; }
-
-.speaker { width: 3.5rem; height: 0.65rem; border-radius: 1rem; background: #20362d; margin: 0 auto 1rem; }
-.demo table { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums; }
-.demo th, .demo td { padding: 0.45rem 0.15rem; text-align: left; border-bottom: 1px solid #dce6de; }
-.demo th:last-child, .demo td:last-child { text-align: right; }
-.demo figcaption { font-size: 0.875rem; color: #e9f2eb; text-align: center; }
 
 .features {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 1.75rem;
+  gap: 1.75rem clamp(1.75rem, 5vw, 4rem);
+  max-width: 55rem;
+  margin-inline: auto;
   border-top: 1px solid #cedbd1;
   padding-block: 2rem 3rem;
 }
