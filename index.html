@@ -3,30 +3,54 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Tenfold is a native iPhone currency converter that shows useful amounts side by side.">
+  <meta name="description" content="Tenfold is a native iPhone currency converter that shows useful amounts side by side, even offline.">
+  <meta name="theme-color" content="#f7f8f4">
   <title>Tenfold — Currency at a glance</title>
   <link rel="icon" type="image/png" href="./tenfold-icon.png">
   <link rel="stylesheet" href="./styles.css">
 </head>
 <body>
   <header class="site-header wrap">
-    <a class="wordmark" href="./">Tenfold</a>
+    <a class="wordmark" href="./" aria-current="page">Tenfold</a>
     <nav aria-label="Main navigation"><a href="./privacy.html">Privacy Policy</a></nav>
   </header>
+
   <main class="wrap">
     <section class="hero" aria-labelledby="hero-title">
-      <img class="app-icon" src="./tenfold-icon.png" alt="Tenfold app icon" width="96" height="96" draggable="false">
+      <img class="app-icon" src="./tenfold-icon.png" alt="" width="80" height="80">
       <h1 id="hero-title">Currency at a glance.</h1>
-      <p class="lead">See useful amounts in another currency without typing each one. Tenfold puts both currencies side by side on your iPhone.</p>
-      <div class="store">
-        <img src="./app-store-badge.svg" alt="Download on the App Store" height="44" draggable="false">
+      <p class="lead">See everyday amounts in two currencies side by side, without typing each one.</p>
+      <p class="availability">Coming to iPhone</p>
+    </section>
+
+    <table class="conversion">
+      <caption>Example conversions</caption>
+      <thead>
+        <tr><th scope="col">US Dollar <span>USD</span></th><th scope="col">Euro <span>EUR</span></th></tr>
+      </thead>
+      <tbody>
+        <tr><td>$10</td><td>€9.20</td></tr>
+        <tr><td>$20</td><td>€18.40</td></tr>
+        <tr><td>$50</td><td>€46.00</td></tr>
+      </tbody>
+    </table>
+
+    <section class="features" aria-label="Tenfold features">
+      <div>
+        <h2>Swipe to change scale</h2>
+        <p>Go from a coffee to a hotel bill with a swipe.</p>
+      </div>
+      <div>
+        <h2>Tap for finer amounts</h2>
+        <p>Expand any row to see the amounts in between.</p>
+      </div>
+      <div>
+        <h2>Convert offline</h2>
+        <p>Use the latest rates saved on your iPhone.</p>
       </div>
     </section>
-    <section class="features" aria-label="Tenfold features">
-      <div><h2>Swipe to change the scale</h2><p>Move from pocket change to big-ticket prices.</p></div>
-      <div><h2>Tap for amounts in between</h2><p>Expand a row to see finer increments for the same currency pair.</p></div>
-      <div><h2>Check rates offline</h2><p>Use the latest rates saved on your iPhone.</p></div>
-    </section>
+
+    <p class="privacy-note">Conversions happen on your iPhone. No account or tracking.</p>
   </main>
 </body>
 </html>
