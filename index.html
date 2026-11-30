@@ -3,48 +3,55 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Tenfold is a native iOS currency converter. Read the Tenfold privacy policy here.">
+  <meta name="description" content="Tenfold is a native iPhone currency converter that shows useful amounts side by side.">
   <title>Tenfold — Currency at a glance</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="./styles.css">
 </head>
 <body>
   <header class="site-header wrap">
-    <span class="wordmark">Tenfold</span>
-    <nav aria-label="Main navigation"><a href="#privacy">Privacy Policy</a></nav>
+    <a class="wordmark" href="./">Tenfold</a>
+    <nav aria-label="Main navigation"><a href="./privacy.html">Privacy Policy</a></nav>
   </header>
   <main class="wrap">
-    <section class="intro" aria-labelledby="intro-title">
-      <h1 id="intro-title">Currency at a glance.</h1>
-      <p>Tenfold is a native iOS currency converter. See useful amounts in another currency without typing each one. Swipe to change the scale or tap a row to see the amounts in between. Saved currency pairs are planned for Tenfold Pro.</p>
+    <section class="hero" aria-labelledby="hero-title">
+      <div>
+        <h1 id="hero-title">Currency at a glance.</h1>
+        <p class="lead">See useful amounts in another currency without typing each one. Tenfold puts both currencies side by side on your iPhone.</p>
+        <div class="store">
+          <p>App Store link pending.</p>
+          <!-- When the listing is confirmed, replace the status above with this link.
+               Save Apple's unmodified black badge next to this file.
+          <a href="APP_STORE_PRODUCT_URL">
+            <img src="./app-store-badge.svg" alt="Download on the App Store" height="44">
+          </a>
+          -->
+        </div>
+      </div>
+      <figure class="demo">
+        <!-- Replace .mockup with an img using class="mockup-image" when the iPhone mockup is ready. -->
+        <div class="mockup" role="img" aria-label="Illustrative conversion table in the iPhone mockup placeholder">
+          <div class="speaker" aria-hidden="true"></div>
+          <table aria-hidden="true">
+            <thead><tr><th scope="col">USD</th><th scope="col">EUR</th></tr></thead>
+            <tbody>
+              <tr><td>10</td><td>9.20</td></tr>
+              <tr><td>20</td><td>18.40</td></tr>
+              <tr><td>30</td><td>27.60</td></tr>
+              <tr><td>40</td><td>36.80</td></tr>
+              <tr><td>50</td><td>46.00</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <figcaption>Illustrative conversion amounts</figcaption>
+      </figure>
     </section>
-    <section id="privacy" aria-labelledby="privacy-title" tabindex="-1">
-      <h2 id="privacy-title">Privacy Policy</h2>
-      <p class="draft"><strong>Draft for review.</strong> Developer identity and privacy contact are pending confirmation. This draft describes the current iOS code and the planned GitHub Pages deployment.</p>
-
-      <h3>Exchange rates</h3>
-      <p>Tenfold downloads a common USD-based exchange-rate dataset from jsDelivr and Cloudflare Pages. The requests carry no selected currencies, saved pairs, or conversion amounts. Tenfold calculates conversions on your device.</p>
-      <p>Tenfold checks rates when you open or return to the app, about every 15 minutes while active and online, and after connectivity returns. It also asks iOS to refresh rates in the background about once a day when permitted. You can turn off Background App Refresh in iOS Settings.</p>
-      <p>The rate hosts receive your IP address and standard request information. Their privacy policies explain how they handle this information.</p>
-      <p><a href="https://www.jsdelivr.com/terms/privacy-policy">jsDelivr Privacy Policy</a> · <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare Privacy Policy</a></p>
-
-      <h3>Device storage</h3>
-      <p>Tenfold stores your selected currencies and denomination preferences on your device. It also keeps the latest valid rate snapshot so you can use it offline. The app has no iCloud sync. Your device or backup provider may include app data in backups according to your settings.</p>
-      <p>A valid newer download replaces the cached rates. To remove local app data, use Delete App in iOS. You can manage retained backups separately through your backup provider.</p>
-
-      <h3>Purchases</h3>
-      <p>The current app has no payment or purchase restoration integration. Saved currency pairs are available in a development preview only. This policy will need updating when real purchases and saved pairs are available.</p>
-
-      <h3>Analytics and diagnostics</h3>
-      <p>Tenfold does not require an account or include ads, analytics, tracking, or an app-integrated crash reporting service. It uses elapsed device time locally to distinguish gestures.</p>
-
-      <h3>Website and release notes</h3>
-      <p>This page uses no cookies, analytics, tracking scripts, or external fonts. It does not automatically request the <a href="./release.json">public release feed</a>. The current iOS app does not fetch that feed.</p>
-      <p>The planned host, GitHub Pages, logs visitors’ IP addresses for security. Requests for the release feed go to the same host. <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/about-github-pages">About GitHub Pages</a></p>
-
-      <h3>Contact</h3>
-      <p>Privacy contact pending confirmation.</p>
+    <section class="features" aria-label="Tenfold features">
+      <div><h2>Swipe to change the scale</h2><p>Move from small amounts to larger ones with a swipe.</p></div>
+      <div><h2>Tap for amounts in between</h2><p>Expand a row to see finer increments for the same currency pair.</p></div>
+      <div><h2>Check rates offline</h2><p>Tenfold keeps a copy of its latest rates so you can check conversions offline.</p></div>
     </section>
   </main>
+  <footer id="privacy" class="site-footer wrap"><a href="./privacy.html">Privacy Policy</a></footer>
 </body>
 </html>
