@@ -15,16 +15,21 @@
   </header>
   <main class="wrap">
     <section class="hero" aria-labelledby="hero-title">
-      <div>
-        <h1 id="hero-title">Currency at a glance.</h1>
-        <p class="lead">See useful amounts in another currency without typing each one. Tenfold puts both currencies side by side on your iPhone.</p>
-        <div class="store">
-          <img src="./app-store-badge.svg" alt="Download on the App Store" height="44" draggable="false">
-        </div>
+      <h1 id="hero-title">Currency at a glance.</h1>
+      <p class="lead">See useful amounts in another currency without typing each one. Tenfold puts both currencies side by side on your iPhone.</p>
+      <div class="store">
+        <img src="./app-store-badge.svg" alt="Download on the App Store" height="44" draggable="false">
       </div>
-      <figure class="demo">
-        <!-- Replace .mockup with an img using class="mockup-image" when the iPhone mockup is ready. -->
-        <div class="mockup" role="img" aria-label="Illustrative conversion table in the iPhone mockup placeholder">
+    </section>
+    <figure class="demo">
+      <div class="phone">
+        <!-- When the portrait recording is ready, replace .mockup with:
+        <video controls playsinline preload="none" poster="./gesture-demo-poster.webp" aria-label="Tenfold gesture demo">
+          <source src="./gesture-demo.mp4" type="video/mp4">
+        </video>
+        Add captions if the recording includes narration.
+        -->
+        <div class="mockup" role="img" aria-label="Illustrative Tenfold screen showing example US dollar and euro conversions">
           <div class="speaker" aria-hidden="true"></div>
           <table aria-hidden="true">
             <thead><tr><th scope="col">USD</th><th scope="col">EUR</th></tr></thead>
@@ -37,9 +42,9 @@
             </tbody>
           </table>
         </div>
-        <figcaption>Illustrative conversion amounts</figcaption>
-      </figure>
-    </section>
+      </div>
+      <figcaption>Illustrative conversion amounts</figcaption>
+    </figure>
     <section class="features" aria-label="Tenfold features">
       <div><h2>Swipe to change the scale</h2><p>Move from small amounts to larger ones with a swipe.</p></div>
       <div><h2>Tap for amounts in between</h2><p>Expand a row to see finer increments for the same currency pair.</p></div>
