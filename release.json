@@ -1,4 +1,27 @@
 {
   "schemaVersion": 1,
-  "releases": []
+  "releases": [
+    {
+      "version": "1.0.0",
+      "date": "2026-12-06",
+      "sections": [
+        {
+          "title": "Currency conversion",
+          "items": [
+            "See a range of amounts in two currencies side by side without typing each amount.",
+            "Swipe left or right to change the scale tenfold. Tap any row to see the amounts in between.",
+            "Search 155 currencies by code, currency name, or country.",
+            "Swap currencies with one tap to see the conversion in the other direction."
+          ]
+        },
+        {
+          "title": "Rates and offline use",
+          "items": [
+            "Tenfold checks for updated exchange rates automatically and shows the date of the rates you’re using.",
+            "Keep converting offline with the latest rates saved on your iPhone."
+          ]
+        }
+      ]
+    }
+  ]
 }
