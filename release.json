@@ -1,5 +1,26 @@
 {
   "schemaVersion": 1,
+  "pro": {
+    "contentVersion": 1,
+    "title": "Your pairs. Always close.",
+    "features": [
+      {
+        "id": "saved-pairs",
+        "title": "Save your pairs",
+        "detail": "Keep the currencies you use most.",
+        "symbol": "bookmark",
+        "minAppVersion": "1.0.0"
+      },
+      {
+        "id": "quick-switch",
+        "title": "Switch in a moment",
+        "detail": "Hold the currency selector to switch between saved pairs.",
+        "symbol": "arrow.left.arrow.right",
+        "minAppVersion": "1.0.0"
+      }
+    ],
+    "footnote": "One payment. No subscription."
+  },
   "releases": [
     {
       "version": "1.0.0",
