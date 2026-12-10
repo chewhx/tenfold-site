@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "pro": {
-    "contentVersion": 1,
+    "contentVersion": 2,
     "title": "Your pairs. Always close.",
     "features": [
       {
@@ -19,7 +19,8 @@
         "minAppVersion": "1.0.0"
       }
     ],
-    "footnote": "One payment. No subscription."
+    "footnote": "One payment. No subscription.",
+    "subtitle": "Save pairs. Switch in a tap."
   },
   "releases": [
     {
